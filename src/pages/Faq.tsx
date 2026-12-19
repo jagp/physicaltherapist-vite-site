@@ -68,7 +68,7 @@ const faqs: Array<[string, string]> = [
   ],
   [
     'How do I book, and is there any paperwork?',
-    'You can request an initial evaluation online or call the clinic at 508-740-0663 — we’ll be in touch within one business day. Visits are by appointment, and we email secure digital intake forms ahead of time so you can complete them before you arrive.',
+    'You can request an initial evaluation online or call the clinic at 617-792-9108 — we’ll be in touch within one business day. Visits are by appointment, and we email secure digital intake forms ahead of time so you can complete them before you arrive.',
   ],
   [
     'Where are you located?',

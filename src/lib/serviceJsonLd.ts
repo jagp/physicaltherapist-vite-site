@@ -5,7 +5,8 @@ export const SITE = {
   url: 'https://stephensonpt.com',
   name: 'Stephenson Physical Therapy',
   practitioner: 'Rebecca Stephenson',
-  telephone: '+1-508-740-0663',
+  telephone: '+1-617-792-9108',
+  faxNumber: '+1-857-300-1378',
   address: {
     streetAddress: '8 Pleasant St Unit 8E',
     addressLocality: 'South Natick',
@@ -38,6 +39,7 @@ export function buildBusinessJsonLd(): object {
     name: SITE.name,
     url: SITE.url,
     telephone: SITE.telephone,
+    faxNumber: SITE.faxNumber,
     address: { '@type': 'PostalAddress', ...SITE.address },
     founder: { '@type': 'Person', name: SITE.practitioner },
   };
