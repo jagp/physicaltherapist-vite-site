@@ -37,3 +37,6 @@ archive.zip
 !.env.example
 docs/superpowers/mocks/creative-heat/component-lab.html
 docs/superpowers/mocks/creative-heat/homepage-remix.html
+
+# omnilog plugin activity log (local only)
+omnilog.md
