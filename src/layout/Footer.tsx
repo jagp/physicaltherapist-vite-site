@@ -29,7 +29,7 @@ export function Footer() {
             <br />
             South Natick, MA 01760
           </p>
-          <p className={s.line}>617-792-9108</p>
+          <p className={s.line}>Call: 617-792-9108</p>
           <p className={s.line}>Fax: 857-300-1378</p>
           <p className={`${s.line} ${s.lineLast}`}>rstephensonpt@gmail.com</p>
         </div>

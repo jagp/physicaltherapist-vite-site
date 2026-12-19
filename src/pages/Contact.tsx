@@ -140,7 +140,7 @@ export function Contact() {
                 <br />
                 South Natick, MA 01760
               </p>
-              <p className={s.visitPhone}>617-792-9108</p>
+              <p className={s.visitPhone}>Call: 617-792-9108</p>
               <p className={s.visitLine}>Fax: 857-300-1378</p>
               <p className={s.visitLast}>rstephensonpt@gmail.com</p>
             </Card>
